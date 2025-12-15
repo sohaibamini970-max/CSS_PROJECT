@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Netflix Clone</title>
+  <style>
+    /* Reset some defaults */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+      background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.9)), url('https://www.azcostadelsol.com/wp-content/uploads/2022/07/840_560.jpeg');
+      background-repeat: no-repeat;
+      background-size: cover;
+      color: white;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 5%;
+    }
+
+    header h1 {
+      color: red;
+      letter-spacing: 5px;
+      font-weight: bold;
+    }
+
+    header button {
+      background-color: rgb(200, 13, 13);
+      color: white;
+      width: 80px;
+      height: 30px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .hero {
+      text-align: center;
+      margin: 80px 5% 0 5%;
+    }
+
+    .hero h1 {
+      font-weight: 700;
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-family: Verdana, Geneva, Tahoma, sans-serif;
+      margin-bottom: 15px;
+    }
+
+    .email-form {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+
+    .email-form input {
+      height: 60px;
+      width: 300px;
+      border-radius: 5px;
+      border: 1px solid rgb(205,196,196);
+      padding-left: 10px;
+      background-color: rgb(29,28,26);
+      color: white;
+      font-size: 16px;
+    }
+
+    .email-form button {
+      background-color: red;
+      border: none;
+      height: 60px;
+      width: 170px;
+      border-radius: 5px;
+      color: white;
+      font-size: 18px;
+      cursor: pointer;
+    }
+
+    .trending {
+      background-color: rgb(4,4,65);
+      border-top: 2px solid red;
+      padding: 40px 5%;
+    }
+
+    .trending h3 {
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .trending-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .trending-item {
+      position: relative;
+      text-align: center;
+    }
+
+    .trending-item img {
+      width: 100%;
+      height: auto;
+      border-radius: 5px;
+    }
+
+    .trending-item p {
+      position: absolute;
+      bottom: 10px;
+      left: 10px;
+      font-size: 2rem;
+      font-weight: 900;
+      color: black;
+      margin: 0;
+    }
+
+    /* Responsive styles */
+    @media (max-width: 1024px) {
+      .hero h1 {
+        font-size: 2rem;
+      }
+      .email-form input {
+        width: 250px;
+      }
+      .email-form button {
+        width: 150px;
+      }
+      .trending-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        gap: 10px;
+      }
+      .hero h1 {
+        font-size: 1.8rem;
+      }
+      .trending-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero h1 {
+        font-size: 1.5rem;
+      }
+      .hero p {
+        font-size: 14px;
+      }
+      .email-form {
+        flex-direction: column;
+      }
+      .email-form input, .email-form button {
+        width: 100%;
+      }
+      .trending-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>NETFLIX</h1>
+    <button>Sign In</button>
+  </header>
+
+  <section class="hero">
+    <h1>Unlimited movies, TV <br> & shows, and more</h1>
+    <p>Starts at 250. Cancel anytime</p>
+    <p>Ready to watch? Enter your email to create or restart your membership</p>
+
+    <div class="email-form">
+      <input type="email" placeholder="Email Address">
+      <button>Get Started</button>
+    </div>
+  </section>
+
+  <section class="trending">
+    <h3>Trending Now</h3>
+    <div class="trending-grid">
+      <div class="trending-item">
+        <img src="https://upload.wikimedia.org/wikipedia/en/e/ed/Mission-_Impossible_%E2%80%93_Dead_Reckoning_Part_One_poster.jpg" alt="">
+        <p>1</p>
+      </div>
+      <div class="trending-item">
+        <img src="https://upload.wikimedia.org/wikipedia/en/e/ed/Mission-_Impossible_%E2%80%93_Dead_Reckoning_Part_One_poster.jpg" alt="">
+        <p>2</p>
+      </div>
+      <div class="trending-item">
+        <img src="https://upload.wikimedia.org/wikipedia/en/e/ed/Mission-_Impossible_%E2%80%93_Dead_Reckoning_Part_One_poster.jpg" alt="">
+        <p>3</p>
+      </div>
+      <div class="trending-item">
+        <img src="https://upload.wikimedia.org/wikipedia/en/e/ed/Mission-_Impossible_%E2%80%93_Dead_Reckoning_Part_One_poster.jpg" alt="">
+        <p>4</p>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
